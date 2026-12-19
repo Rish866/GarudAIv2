@@ -50,41 +50,46 @@ interface NavSection {
   items: NavItem[];
 }
 
+// Core-first navigation (Phase 1): the modules a fleet owner opens daily
+// stay visible by default. Every other module remains available under
+// "More modules" — no routes, permissions, or module code are removed.
 const navSections: NavSection[] = [
   {
-    id: 'overview',
-    label: 'Overview',
+    id: 'core',
+    label: 'Core',
     icon: LayoutDashboard,
     items: [
       { id: 'dashboard', label: 'Dashboard', icon: LayoutDashboard },
-      { id: 'notifications', label: 'Notifications', icon: Bell },
-    ],
-  },
-  {
-    id: 'operations',
-    label: 'Operations',
-    icon: Route,
-    items: [
-      { id: 'enquiries', label: 'Enquiries', icon: MessageSquare },
-      { id: 'indents', label: 'Indents / Orders', icon: Package },
       { id: 'trips', label: 'Trips', icon: Route },
+      { id: 'market', label: 'Market Hire', icon: ShoppingCart },
       { id: 'fleet', label: 'Fleet', icon: Truck },
       { id: 'drivers', label: 'Drivers', icon: Users },
       { id: 'customers', label: 'Customers', icon: Building2 },
       { id: 'vendors', label: 'Vendors', icon: Users },
+      { id: 'billing', label: 'Billing', icon: Receipt },
+      { id: 'accounts', label: 'Cash & Bank', icon: DollarSign },
+      { id: 'documents', label: 'Documents', icon: FileText },
+      { id: 'expiry', label: 'Doc Expiry', icon: AlertTriangle },
+      { id: 'notifications', label: 'Notifications', icon: Bell },
+    ],
+  },
+  {
+    id: 'more_operations',
+    label: 'More modules · Operations',
+    icon: Route,
+    items: [
+      { id: 'enquiries', label: 'Enquiries', icon: MessageSquare },
+      { id: 'indents', label: 'Indents / Orders', icon: Package },
       { id: 'contracts', label: 'Contracts', icon: FileText },
-      { id: 'market', label: 'Market Hire', icon: ShoppingCart },
       { id: 'routes', label: 'Route Master', icon: MapPin },
       { id: 'transfers', label: 'Branch Transfers', icon: Package },
     ],
   },
   {
-    id: 'finance',
-    label: 'Finance',
+    id: 'more_finance',
+    label: 'More modules · Finance',
     icon: Receipt,
     items: [
-      { id: 'billing', label: 'Billing', icon: Receipt },
-      { id: 'accounts', label: 'Cash & Bank', icon: DollarSign },
       { id: 'purchases', label: 'Purchases', icon: ShoppingCart },
       { id: 'sales', label: 'Sales', icon: Receipt },
       { id: 'pnl', label: 'P&L / Balance Sheet', icon: DollarSign },
@@ -97,8 +102,8 @@ const navSections: NavSection[] = [
     ],
   },
   {
-    id: 'fleet_ops',
-    label: 'Fleet Ops',
+    id: 'more_fleet_ops',
+    label: 'More modules · Fleet Ops',
     icon: Wrench,
     items: [
       { id: 'fuel', label: 'Fuel', icon: Fuel },
@@ -106,15 +111,13 @@ const navSections: NavSection[] = [
       { id: 'maintenance', label: 'Maintenance', icon: Wrench },
       { id: 'workorders', label: 'Work Orders', icon: Wrench },
       { id: 'challans', label: 'Challans', icon: FileText },
-      { id: 'documents', label: 'Documents', icon: FileText },
       { id: 'ewaybill', label: 'E-Way Bill', icon: FileText },
-      { id: 'expiry', label: 'Doc Expiry', icon: AlertTriangle },
       { id: 'claims', label: 'Claims & Insurance', icon: AlertTriangle },
     ],
   },
   {
-    id: 'tracking',
-    label: 'Tracking & AI',
+    id: 'more_tracking',
+    label: 'More modules · Tracking & AI',
     icon: Satellite,
     items: [
       { id: 'gps', label: 'GPS Settings', icon: Satellite },
@@ -127,8 +130,8 @@ const navSections: NavSection[] = [
     ],
   },
   {
-    id: 'admin',
-    label: 'Admin',
+    id: 'more_admin',
+    label: 'More modules · Admin',
     icon: Shield,
     items: [
       { id: 'reports', label: 'Reports', icon: BarChart3 },
@@ -160,7 +163,7 @@ export default function Sidebar() {
   const { accessibleBranches, selectedBranchId, hasAllBranchAccess, selectBranch } = useBranch();
 
   const [branchOpen, setBranchOpen] = useState(false);
-  const [expandedSections, setExpandedSections] = useState<string[]>(['overview', 'operations', 'admin']);
+  const [expandedSections, setExpandedSections] = useState<string[]>(['core']);
 
   const { can } = usePermission();
 

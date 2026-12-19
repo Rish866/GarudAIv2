@@ -21,7 +21,7 @@ const features = [
   {
     icon: Truck,
     title: 'Fleet Management',
-    description: 'Track every vehicle — owned, attached, or market hired.',
+    description: 'Your own vehicles, market-hired vehicles, and machines in one fleet list.',
     color: 'bg-blue-100 text-blue-600',
   },
   {
@@ -32,20 +32,20 @@ const features = [
   },
   {
     icon: MapPin,
-    title: 'GPS Tracking',
-    description: 'Live location updates with speed and ignition status.',
+    title: 'Market Hire Margin',
+    description: 'Hire rate, advance, and balance per market vehicle — margin visible to the owner.',
     color: 'bg-cyan-100 text-cyan-600',
   },
   {
     icon: Receipt,
     title: 'Billing & GST',
-    description: 'Auto-generate GST invoices with e-way bill integration.',
+    description: 'GST invoices from completed trips, with payment pending tracked party-wise.',
     color: 'bg-green-100 text-green-600',
   },
   {
     icon: Users,
-    title: 'Driver Management',
-    description: 'Assign drivers, track performance and compliance docs.',
+    title: 'Drivers & Operators',
+    description: 'Assign drivers and operators, track licence and document expiry.',
     color: 'bg-violet-100 text-violet-600',
   },
   {
@@ -56,20 +56,20 @@ const features = [
   },
   {
     icon: Zap,
-    title: 'Fuel Analytics',
-    description: 'Monitor fuel consumption and spot inefficiencies fast.',
+    title: 'Earthmovers & Construction',
+    description: 'JCB, excavator, tipper and mixer records today; hourly log-sheet flow in development.',
     color: 'bg-yellow-100 text-yellow-700',
   },
   {
     icon: BarChart3,
-    title: 'Tyre Tracking',
-    description: 'Track tyre life, rotations, and replacement schedules.',
+    title: 'Payment Pending',
+    description: 'Who owes how much, since when — and what you owe market vehicle owners.',
     color: 'bg-rose-100 text-rose-600',
   },
   {
     icon: Route,
-    title: 'Customer Portal',
-    description: 'Give customers a branded portal to track their shipments.',
+    title: 'Customers & Vendors',
+    description: 'Parties, market owners, brokers, and suppliers with outstanding balances.',
     color: 'bg-teal-100 text-teal-600',
   },
 ];
@@ -77,78 +77,74 @@ const features = [
 const steps = [
   {
     step: '01',
-    title: 'Connect your GPS',
+    title: 'Add fleet & market owners',
     description:
-      'Integrate your existing GPS devices in minutes. We support 100+ device models used across India.',
+      'Enter your own vehicles and machines, plus the market owners you hire from.',
     icon: MapPin,
   },
   {
     step: '02',
-    title: 'Manage Operations',
+    title: 'Run trips & hires',
     description:
-      'Handle the full trip lifecycle — from enquiry and booking to delivery and POD collection.',
+      'Record trips, LR, diesel, driver advance, and market-hire slips as work happens.',
     icon: Truck,
   },
   {
     step: '03',
-    title: 'Grow Revenue',
+    title: 'Bill & collect',
     description:
-      'Use analytics and automated billing to cut costs, reduce disputes, and scale confidently.',
+      'Raise the bill, track payment pending, and see margin on every market-hired trip.',
     icon: BarChart3,
   },
 ];
 
 const plans = [
   {
-    name: 'Starter',
+    name: 'Pilot',
     price: '₹2,999',
-    period: '/month',
-    description: 'Perfect for small fleets getting started',
-    vehicles: 'Up to 10 vehicles',
+    period: ' pilot',
+    description: 'First-month pilot with setup help',
+    vehicles: 'Core modules, guided setup',
     popular: false,
     features: [
-      'Fleet & trip management',
-      'Basic GPS tracking',
-      'GST billing',
-      '5 user accounts',
-      'Email support',
-      'Document vault (1 GB)',
+      'Fleet, trips & market hire',
+      'Billing & payment pending',
+      'Document expiry alerts',
+      'Owner + staff logins',
+      'Setup with your real data',
+      'Direct support during pilot',
     ],
   },
   {
-    name: 'Professional',
-    price: '₹7,999',
+    name: 'Basic',
+    price: '₹999',
     period: '/month',
-    description: 'For growing transport businesses',
-    vehicles: 'Up to 50 vehicles',
+    description: 'After pilot, for small fleets',
+    vehicles: 'Up to 10 assets',
     popular: true,
     features: [
-      'Everything in Starter',
-      'Advanced analytics',
-      'Driver payroll',
-      'Tyre tracking',
-      'Fuel analytics',
-      '20 user accounts',
-      'Priority support',
-      'Document vault (10 GB)',
+      'Everything in Pilot',
+      'Market-hire entries unlimited',
+      'Customers, vendors & outstanding',
+      'Cash & bank tracking',
+      'Reports and exports',
+      'Email support',
     ],
   },
   {
-    name: 'Enterprise',
-    price: '₹14,999',
+    name: 'Growth',
+    price: '₹2,499',
     period: '/month',
-    description: 'Built for large-scale operations',
-    vehicles: 'Unlimited vehicles',
+    description: 'After pilot, for growing fleets',
+    vehicles: '11–40 assets',
     popular: false,
     features: [
-      'Everything in Professional',
-      'Multi-branch support',
-      'Customer tracking portal',
-      'Custom integrations',
-      'Unlimited users',
-      'Dedicated account manager',
-      'Document vault (unlimited)',
-      'SLA guarantee',
+      'Everything in Basic',
+      'More staff logins & permissions',
+      'Branch-wise records',
+      'Priority support',
+      'Earthmover log-sheet when live',
+      'Pilot customers first for new modules',
     ],
   },
 ];
@@ -156,24 +152,24 @@ const plans = [
 const testimonials = [
   {
     quote:
-      'Garud AI transformed our operations completely. We saved 20% on fuel costs and cut billing time by 80%.',
-    author: 'Amit Patel',
-    role: 'CEO, Patel Logistics',
+      'We are onboarding a small pilot group of fleet owners first — your real trips, market hires, and payment pending, set up with you.',
+    author: 'Pilot programme',
+    role: 'Now onboarding',
     rating: 5,
   },
   {
     quote:
-      'The GPS tracking and trip management modules are exactly what we needed. Our customers love the tracking portal.',
-    author: 'Sunita Reddy',
-    role: 'Operations Head, SR Freight Services',
+      'Garud AI is in beta. GPS integration, e-way-bill API, and the driver mobile app are not live yet — we will say so plainly, not sell them early.',
+    author: 'Honest status',
+    role: 'Late MVP / beta',
     rating: 5,
   },
 ];
 
 const stats = [
-  { value: '2000+', label: 'Trucks Tracked' },
-  { value: '₹50Cr+', label: 'Freight Managed' },
-  { value: '500+', label: 'Transport Companies' },
+  { value: 'Own + Market', label: 'Fleet in one place' },
+  { value: 'Trip → Bill', label: 'Payment pending tracked' },
+  { value: 'Pilot', label: 'Now onboarding' },
 ];
 
 const containerVariants = {
@@ -232,7 +228,7 @@ export default function LandingPage({ onGetStarted }: LandingPageProps) {
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-white text-xs font-semibold mb-6"
           >
             <Zap size={12} className="text-yellow-400" />
-            AI-Powered Transport ERP — 49 Modules
+            Transport ERP — Own Fleet + Market Hire
           </motion.div>
 
           <motion.h1
@@ -241,9 +237,9 @@ export default function LandingPage({ onGetStarted }: LandingPageProps) {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-4xl sm:text-5xl lg:text-7xl font-extrabold text-white leading-tight tracking-tight"
           >
-            India&apos;s Smartest
+            Own Fleet. Market Hire.
             <span className="block bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">
-              Transport ERP
+              One Clear Hisaab.
             </span>
           </motion.h1>
 
@@ -253,7 +249,7 @@ export default function LandingPage({ onGetStarted }: LandingPageProps) {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mt-6 text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed"
           >
-            From enquiry to profit — fleet tracking, trip management, billing, compliance, AI analytics. Everything a transporter needs, in one powerful platform.
+            For transporters and fleet owners who run their own vehicles and hire from the market — trips, market-hire margin, billing, and payment pending in one place. Earthmovers and construction vehicles included.
           </motion.p>
 
           <motion.div
@@ -266,11 +262,11 @@ export default function LandingPage({ onGetStarted }: LandingPageProps) {
               onClick={onGetStarted}
               className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 rounded-xl text-white text-sm font-bold bg-gradient-to-r from-blue-500 to-indigo-500 hover:from-blue-600 hover:to-indigo-600 shadow-2xl shadow-blue-500/40 hover:shadow-blue-500/60 transition-all transform hover:scale-105"
             >
-              Start Free Trial
+              Request Pilot Access
               <ArrowRight size={16} />
             </button>
             <button className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 rounded-xl text-white text-sm font-semibold border border-white/30 hover:border-white/60 hover:bg-white/10 backdrop-blur-sm transition-all">
-              Watch Demo
+              See Core Modules
             </button>
           </motion.div>
 
@@ -308,7 +304,7 @@ export default function LandingPage({ onGetStarted }: LandingPageProps) {
               Built for Indian Transport Businesses
             </h2>
             <p className="mt-4 text-gray-500 max-w-2xl mx-auto">
-              From a single truck owner to a 500-vehicle fleet — Garud AI scales with you.
+              Built for owners with their own fleet plus market-hired vehicles and machines.
             </p>
           </motion.div>
 
@@ -354,7 +350,7 @@ export default function LandingPage({ onGetStarted }: LandingPageProps) {
             </p>
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">How It Works</h2>
             <p className="mt-4 text-gray-500 max-w-xl mx-auto">
-              Get up and running in under a day. No tech team required.
+              Pilot setup is done with you, using your real fleet and party data.
             </p>
           </motion.div>
 
@@ -396,12 +392,12 @@ export default function LandingPage({ onGetStarted }: LandingPageProps) {
             className="text-center mb-16"
           >
             <p className="text-sm font-semibold text-blue-600 uppercase tracking-wider mb-3">
-              Transparent pricing
+              Pilot pricing
             </p>
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">
-              Plans That Grow With You
+              Pilot Pricing, Confirmed in Writing
             </h2>
-            <p className="mt-4 text-gray-500">No hidden fees. Cancel anytime.</p>
+            <p className="mt-4 text-gray-500">Pilot prices below. Final terms are confirmed with you before onboarding — no surprise charges.</p>
           </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
@@ -420,7 +416,7 @@ export default function LandingPage({ onGetStarted }: LandingPageProps) {
               >
                 {plan.popular && (
                   <div className="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-blue-400 to-indigo-400 text-white text-xs font-bold shadow-md whitespace-nowrap">
-                    MOST POPULAR
+                    PILOT FIRST
                   </div>
                 )}
 
@@ -472,7 +468,7 @@ export default function LandingPage({ onGetStarted }: LandingPageProps) {
                       : 'bg-blue-600 text-white hover:bg-blue-700 shadow-lg shadow-blue-500/20'
                   }`}
                 >
-                  Get Started
+                  Request Pilot Access
                 </button>
               </motion.div>
             ))}
@@ -491,10 +487,10 @@ export default function LandingPage({ onGetStarted }: LandingPageProps) {
             className="text-center mb-14"
           >
             <p className="text-sm font-semibold text-blue-600 uppercase tracking-wider mb-3">
-              Trusted by transporters
+              Pilot programme
             </p>
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">
-              What Our Customers Say
+              Built With Fleet Owners, Not For Show
             </h2>
           </motion.div>
 
@@ -541,25 +537,25 @@ export default function LandingPage({ onGetStarted }: LandingPageProps) {
           className="max-w-3xl mx-auto text-center"
         >
           <h2 className="text-3xl sm:text-4xl font-bold text-white leading-tight">
-            Ready to digitize your transport business?
+            Ready to see your fleet hisaab clearly?
           </h2>
           <p className="mt-4 text-blue-100 text-lg">
-            Join 500+ transport companies already running on Garud AI.
+            Join the pilot group of transporters and fleet owners shaping Garud AI.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
             <button
               onClick={onGetStarted}
               className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-white text-blue-700 text-sm font-semibold hover:bg-blue-50 shadow-xl transition-all"
             >
-              Start Free Trial
+              Request Pilot Access
               <ArrowRight size={16} />
             </button>
             <button className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl text-white text-sm font-semibold border border-white/30 hover:bg-white/10 transition-all">
-              Contact Sales
+              Talk to Us
             </button>
           </div>
           <p className="mt-6 text-blue-200 text-xs">
-            No credit card required · 14-day free trial · Cancel anytime
+            Invite-only pilot · Core modules first · Honest beta status
           </p>
         </motion.div>
       </section>
@@ -576,7 +572,7 @@ export default function LandingPage({ onGetStarted }: LandingPageProps) {
                 <span className="text-white font-bold text-base">Garud AI</span>
               </div>
               <p className="text-sm leading-relaxed max-w-xs">
-                India&apos;s most complete Transport ERP — built for the road ahead.
+                Transporter ERP for own fleet, market hire, earthmovers, and construction vehicles.
               </p>
             </div>
 
