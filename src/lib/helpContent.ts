@@ -88,6 +88,11 @@ export const MODULE_HELP: Record<ModuleName, HelpInfo> = {
     content: 'Manage hired vehicles from market — hire slips, advances, freight bills, and settlement.',
     steps: ['Register market vehicle with owner details', 'Create hire slip with agreed rate', 'Track advance given and balance', 'Generate freight bill for settlement', 'Record payment to owner'],
   },
+  earthmover: {
+    title: 'Sites / Log Sheet',
+    content: 'Earthmover and construction machines deployed to sites — JCB, excavator, loader, crane, tipper. Daily log sheet with HMR readings; only approved hours are billed.',
+    steps: ['Create a deployment: machine, customer, site, rate (hourly/daily/monthly), minimum guarantee', 'Fill the daily log sheet: HMR start/end, idle and breakdown hours, diesel', 'Approve or dispute each day — disputed hours keep claimed and accepted values', 'Billing Summary shows amount due after retention and advance; export CSV for the customer'],
+  },
   documents: {
     title: 'Document Vault',
     content: 'All vehicle and driver documents in one place with automatic expiry alerts.',

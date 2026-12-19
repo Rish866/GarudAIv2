@@ -46,6 +46,12 @@ export const PERMISSIONS = {
   'trips.update': 'Update trip status',
   'trips.delete': 'Cancel/delete trips',
 
+  // Earthmover site deployments & log sheets
+  'deployments.read': 'View site deployments and log sheets',
+  'deployments.create': 'Create deployments and log sheets',
+  'deployments.update': 'Edit deployments and log sheets',
+  'deployments.approve': 'Approve/dispute log sheets',
+
   // Enquiries & Quotations
   'enquiries.read': 'View enquiries',
   'enquiries.create': 'Create enquiries',
@@ -166,6 +172,7 @@ export const ROLE_PERMISSION_MATRIX: Record<OrganizationRole, Permission[]> = {
     'enquiries.read', 'enquiries.create',
     'quotations.read', 'quotations.create', 'quotations.update',
     'indents.read', 'indents.create', 'indents.update',
+    'deployments.read', 'deployments.create', 'deployments.update', 'deployments.approve',
     'invoices.read',
     'expenses.read', 'expenses.create',
     'fuel.read', 'fuel.create',
@@ -185,6 +192,7 @@ export const ROLE_PERMISSION_MATRIX: Record<OrganizationRole, Permission[]> = {
     'customers.read',
     'trips.read', 'trips.create', 'trips.update',
     'indents.read', 'indents.create', 'indents.update',
+    'deployments.read', 'deployments.create', 'deployments.update',
     'tracking.read',
     'documents.read',
   ],
@@ -197,6 +205,7 @@ export const ROLE_PERMISSION_MATRIX: Record<OrganizationRole, Permission[]> = {
     'maintenance.read', 'maintenance.create', 'maintenance.update',
     'tyres.read', 'tyres.create', 'tyres.update',
     'documents.read', 'documents.upload', 'documents.delete',
+    'deployments.read', 'deployments.create', 'deployments.update',
     'tracking.read', 'tracking.manage',
     'geofencing.read', 'geofencing.manage',
     'reports.read',
@@ -205,6 +214,7 @@ export const ROLE_PERMISSION_MATRIX: Record<OrganizationRole, Permission[]> = {
   accountant: [
     'dashboard.read',
     'customers.read',
+    'deployments.read',
     'vendors.read',
     'invoices.read', 'invoices.create', 'invoices.update',
     'payments.read', 'payments.create', 'payments.update',
@@ -260,6 +270,7 @@ export const ROLE_PERMISSION_MATRIX: Record<OrganizationRole, Permission[]> = {
     'invoices.read',
     'reports.read',
     'tracking.read',
+    'deployments.read',
   ],
 };
 
