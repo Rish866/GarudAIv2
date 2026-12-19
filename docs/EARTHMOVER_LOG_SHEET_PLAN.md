@@ -1,8 +1,12 @@
 # Earthmover Log Sheet & Site Deployment — Build Spec (Phase 2)
 
-Status: **spec only**. No schema migration, UI, or production change is made
-by this document. It exists so the Phase 2 build starts from the real
-workflow instead of guesswork.
+Status: **built in code (Phase 2)** — `deployments`, `log_sheets`, and
+`retention_receivables` tables (migration 015, file only), Sites / Log Sheet
+core module, approval/dispute flow, and billing summary with CSV export.
+Migration 015 is **not applied to production** until backup + staging
+dry-run; the module shows a clear notice until then. Still open from this
+spec: machine profit/utilisation report, idle/missing-log-sheet alerts,
+retention release tracking UI, and invoice generation from approved hours.
 
 ## Why this is missing today
 

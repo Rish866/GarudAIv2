@@ -58,6 +58,7 @@ export const MODULE_ROUTES: Record<ModuleName, string> = {
   claims: '/claims',
   vendorportal: '/vendor-portal',
   profitability: '/profitability',
+  earthmover: '/sites-log-sheet',
 };
 
 /**

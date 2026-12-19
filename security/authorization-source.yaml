@@ -661,6 +661,86 @@ business_tables:
       - organization_owner
       - admin
       cond: payment_status = 'pending'
+  deployments:
+    select:
+    - organization_owner
+    - admin
+    - operations_manager
+    - dispatcher
+    - fleet_manager
+    - accountant
+    - viewer
+    insert:
+    - organization_owner
+    - admin
+    - operations_manager
+    - dispatcher
+    update:
+    - organization_owner
+    - admin
+    - operations_manager
+    - dispatcher
+    update_cols:
+    - status
+    - end_date
+    - expected_end_date
+    - operator_id
+    - operator_name
+    - remarks
+    delete:
+      roles:
+      - organization_owner
+      - admin
+      cond: status = 'planned'
+  log_sheets:
+    select:
+    - organization_owner
+    - admin
+    - operations_manager
+    - dispatcher
+    - fleet_manager
+    - accountant
+    - viewer
+    insert:
+    - organization_owner
+    - admin
+    - operations_manager
+    - dispatcher
+    - fleet_manager
+    update:
+    - organization_owner
+    - admin
+    - operations_manager
+    update_cols:
+    - status
+    - accepted_hours
+    - dispute_reason
+    - remarks
+    delete:
+      roles:
+      - organization_owner
+      - admin
+      cond: status = 'draft'
+  retention_receivables:
+    select:
+    - organization_owner
+    - admin
+    - operations_manager
+    - accountant
+    insert:
+    - organization_owner
+    - admin
+    - accountant
+    update:
+    - organization_owner
+    - admin
+    - accountant
+    update_cols:
+    - status
+    - released_date
+    - expected_release_date
+    - remarks
+    delete: null
   work_orders:
     select:
     - organization_owner

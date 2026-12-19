@@ -28,6 +28,7 @@ import {
   Bell,
   Shield,
   Globe,
+  HardHat,
 } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { useStore } from '../../store/useStore';
@@ -62,6 +63,7 @@ const navSections: NavSection[] = [
       { id: 'dashboard', label: 'Dashboard', icon: LayoutDashboard },
       { id: 'trips', label: 'Trips', icon: Route },
       { id: 'market', label: 'Market Hire', icon: ShoppingCart },
+      { id: 'earthmover', label: 'Sites / Log Sheet', icon: HardHat },
       { id: 'fleet', label: 'Fleet', icon: Truck },
       { id: 'drivers', label: 'Drivers', icon: Users },
       { id: 'customers', label: 'Customers', icon: Building2 },

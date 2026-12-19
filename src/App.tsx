@@ -41,6 +41,7 @@ const TyreModule = lazy(() => import('./components/modules/tyres/TyreModule'));
 const PayrollModule = lazy(() => import('./components/modules/payroll/PayrollModule'));
 const ContractRateModule = lazy(() => import('./components/modules/contracts/ContractRateModule'));
 const MarketHireModule = lazy(() => import('./components/modules/market/MarketHireModule'));
+const EarthmoverModule = lazy(() => import('./components/modules/earthmover/EarthmoverModule'));
 const DocumentVaultModule = lazy(() => import('./components/modules/documents/DocumentVaultModule'));
 const GPSSettingsModule = lazy(() => import('./components/modules/gps/GPSSettingsModule'));
 const AccountsModule = lazy(() => import('./components/modules/accounts/AccountsModule'));
@@ -91,6 +92,7 @@ const moduleComponents: Partial<Record<ModuleName, React.LazyExoticComponent<Rea
   payroll: PayrollModule,
   contracts: ContractRateModule,
   market: MarketHireModule,
+  earthmover: EarthmoverModule,
   documents: DocumentVaultModule,
   gps: GPSSettingsModule,
   accounts: AccountsModule,

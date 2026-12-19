@@ -51,6 +51,7 @@ export const MODULE_PERMISSIONS: Record<ModuleName, ModulePermissionSet> = {
   vendors: { view: 'vendors.read', create: 'vendors.create', update: 'vendors.update', archive: 'vendors.delete' },
   contracts: { view: 'customers.read', create: 'customers.create', update: 'customers.update' },
   market: { view: 'vendors.read', create: 'vendors.create', update: 'vendors.update' },
+  earthmover: { view: 'deployments.read', create: 'deployments.create', update: 'deployments.update', approve: 'deployments.approve', export: 'reports.export', financial: 'finance.read' },
   routes: { view: 'trips.read', create: 'trips.create', update: 'trips.update' },
   transfers: { view: 'vehicles.read', create: 'vehicles.update' },
 

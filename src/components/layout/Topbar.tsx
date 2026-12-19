@@ -78,6 +78,7 @@ const moduleLabels: Record<ModuleName, string> = {
   claims: 'Claims & Insurance',
   vendorportal: 'Vendor Portal',
   profitability: 'Profitability',
+  earthmover: 'Sites / Log Sheet',
 };
 
 const notificationIcons: Record<string, React.ComponentType<{ size?: number; className?: string }>> = {
