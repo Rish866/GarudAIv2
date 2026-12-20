@@ -23,6 +23,7 @@ import { queryClient } from './lib/queryClient';
 import { getModuleFromPath } from './router/routes';
 import { AuthProvider, useAuth } from './contexts/AuthContext';
 import InviteAcceptPage from './components/InviteAcceptPage';
+const DemoPage = lazy(() => import('./components/DemoPage'));
 
 // Lazy-loaded modules
 const DashboardModule = lazy(() => import('./components/modules/dashboard/DashboardModule'));
@@ -793,6 +794,15 @@ function SessionTimeoutContainer() {
 
 export default function App() {
   const { theme } = useStore();
+
+  // Public demo: no auth, no Supabase. Sample data only.
+  if (window.location.pathname === '/demo' || window.location.pathname === '/demo/') {
+    return (
+      <Suspense fallback={<div className="flex items-center justify-center min-h-screen"><Loader2 size={32} className="animate-spin text-blue-600" /></div>}>
+        <DemoPage />
+      </Suspense>
+    );
+  }
 
   return (
     <div className={theme === 'dark' ? 'dark' : ''}>

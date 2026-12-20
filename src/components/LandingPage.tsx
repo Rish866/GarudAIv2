@@ -197,12 +197,17 @@ export default function LandingPage({ onGetStarted }: LandingPageProps) {
             </div>
             <span className="text-lg font-bold text-white">Garud AI</span>
           </div>
-          <button
-            onClick={onGetStarted}
-            className="px-5 py-2 rounded-lg text-sm font-semibold text-white border border-white/30 hover:bg-white/10 transition-colors"
-          >
-            Login
-          </button>
+          <div className="flex items-center gap-2">
+            <a href="/demo" className="px-5 py-2 rounded-lg text-sm font-bold text-white bg-blue-600 hover:bg-blue-500 transition-colors">
+              View Live Demo
+            </a>
+            <button
+              onClick={onGetStarted}
+              className="px-5 py-2 rounded-lg text-sm font-semibold text-white border border-white/30 hover:bg-white/10 transition-colors"
+            >
+              Login
+            </button>
+          </div>
         </div>
       </nav>
 
@@ -265,9 +270,9 @@ export default function LandingPage({ onGetStarted }: LandingPageProps) {
               Request Pilot Access
               <ArrowRight size={16} />
             </button>
-            <button className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 rounded-xl text-white text-sm font-semibold border border-white/30 hover:border-white/60 hover:bg-white/10 backdrop-blur-sm transition-all">
-              See Core Modules
-            </button>
+            <a href="/demo" className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 rounded-xl text-white text-sm font-bold bg-emerald-600 hover:bg-emerald-500 shadow-2xl transition-all">
+              View Live Demo — No Login Needed
+            </a>
           </motion.div>
 
           {/* Stats */}
